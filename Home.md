@@ -1,4 +1,5 @@
-#Quick Start Guide
+# Quick Start Guide
+
 This is a simple quick start guide how to clone my project and get it running.
 
 1. You will need to be on Windows, since i am using SoLoud as an Audio Manager.
