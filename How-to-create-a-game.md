@@ -1,6 +1,6 @@
 # How to make a game
 
-Also see [formatting .json files](Json.md)
+Also see [formatting .json files](https://github.com/xXM-BXx/hexes-and-hexes/wiki/Json-Formatting)
 ## My Engine
 My Engine has functionality to render sprites and animated sprites from atlas textures. It has a tile map with an auto-tiling feature.
 It can also render and manage Ui components and their inputs. It also contains an Audio Manager with Miniaudio.
