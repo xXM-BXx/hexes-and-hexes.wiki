@@ -3,7 +3,7 @@
 Also see [formatting .json files](Json.md)
 ## My Engine
 My Engine has functionality to render sprites and animated sprites from atlas textures. It has a tile map with an auto-tiling feature.
-It can also render and manage Ui components and their inputs. It also contains an Audio Manager with SoLoud.
+It can also render and manage Ui components and their inputs. It also contains an Audio Manager with Miniaudio.
 It however has no physics processing. This makes it best suited for e.g. 2D Turn Based Games, that can work around those restrictions.
 
 But without a GUI my engine is far clunkier than a "proper" engine, and should really only be used out of curiosity.
@@ -70,8 +70,8 @@ add_custom_command(TARGET ${EXE_FILE} PRE_BUILD
 ```
 Your ```Game.h``` should contain this to automatically link the update event etc.:
 ```C++
-class Game : public gl3::engine::Game{
-    using gl3::engine::Game::Game;
+class Game : public hnh::engine::Game{
+    using hnh::engine::Game::Game;
 }
 ```
 And lastly your ```main.cpp``` should look like this:
@@ -82,9 +82,9 @@ And lastly your ```main.cpp``` should look like this:
 ///Create a Engine and a game, the run the engine.
 int main() {
     try {
-        gl3::engine::Engine& engine = gl3::engine::Engine::get();
+        gl3::engine::Engine& engine = hnh::engine::Engine::get();
         engine.init(1920, 1080, "Your Window Name"); //Change this name
-        gl3::Game game = gl3::Game(&engine);
+        hnh::Game game = gl3::Game(&engine);
         engine.run();
     }
     catch(const std::exception &e) {
@@ -106,9 +106,9 @@ In ```onStart()``` you could then create an Object like:
 ```C++
 auto newObject = engine::Engine::get()->getObjectManager()->addObject<engine::GameObject>();
 ```
-When using ```engine::HexGrid<HexTileType>``` you can add your own ```game::CustomHexTile``` by extending ```gl3::engine::HexTile```.
+When using ```engine::HexGrid<HexTileType>``` you can add your own ```game::CustomHexTile``` by extending ```hnh::engine::HexTile```.
 
-You can generally extend ```gl3::engine::GameObject``` and ```gl3::engine::ui::UIObject``` but you need to remember to override
+You can generally extend ```hnh::engine::GameObject``` and ```hnh::engine::ui::UIObject``` but you need to remember to override
 ``draw()`` and ``checkForUiInput()``. And you will always need at least one top level object registered with the object manager to be in the game loop.
 
 For more information refer to the API-Documentation.
