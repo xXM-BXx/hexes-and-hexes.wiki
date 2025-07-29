@@ -17,7 +17,7 @@ git clone --recursive --depth 1 https://github.com/xXM-BXx/hexes-and-hexes.git
 5. You should now have a running configuration -> compile the code and have fun!
 ### How to play my game
 
-For how to play my game look into [this](wiki/Game.md).
+For how to play my game look into [this](https://github.com/xXM-BXx/hexes-and-hexes/wiki/How-to-create-a-game).
 
 ### How to make a game
 
