@@ -21,6 +21,6 @@ For how to play my game look into [this](https://github.com/xXM-BXx/hexes-and-he
 
 ### How to make a game
 
-If you already read the API Documentation and are wondering how to properly format the diverse .json files, look into [this](wiki/Json.md). 
+If you already read the API Documentation and are wondering how to properly format the diverse .json files, look into [this](https://github.com/xXM-BXx/hexes-and-hexes/wiki/Json-Formatting). 
 
 For how to make a new game using my game engine look into [this](https://github.com/xXM-BXx/hexes-and-hexes/wiki/How-to-create-a-game).
