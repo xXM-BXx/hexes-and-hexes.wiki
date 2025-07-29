@@ -1,4 +1,3 @@
-# Json Formatting
 My Engine uses ```.json``` to load setups for several different classes.
 
 Beyond my engines usage, you can of course define you own structure for e.g. save games.
