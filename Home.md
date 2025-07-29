@@ -17,10 +17,10 @@ git clone --recursive --depth 1 https://github.com/xXM-BXx/hexes-and-hexes.git
 5. You should now have a running configuration -> compile the code and have fun!
 ### How to play my game
 
-For how to play my game look into [this](https://github.com/xXM-BXx/hexes-and-hexes/wiki/How-to-create-a-game).
+For how to play my game look into [this](https://github.com/xXM-BXx/hexes-and-hexes/wiki/How-to-play-the-game).
 
 ### How to make a game
 
 If you already read the API Documentation and are wondering how to properly format the diverse .json files, look into [this](wiki/Json.md). 
 
-For how to make a new game using my game engine look into [this](wiki/Engine.md).
+For how to make a new game using my game engine look into [this](https://github.com/xXM-BXx/hexes-and-hexes/wiki/How-to-create-a-game).
